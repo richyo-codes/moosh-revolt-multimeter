@@ -30,7 +30,7 @@ dependency_overrides:
   url_launcher_linux:
     git:
       url: https://github.com/richyo-codes/packages
-      ref: 3c47c005a32ecdd1baf6b021a09236548eb60909
+      ref: 5ec3f6eeb373f61d571929d03ad6b2d97cf7254b
       path: packages/url_launcher/url_launcher_linux
 
 dev_dependencies:
